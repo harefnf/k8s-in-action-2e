@@ -8,6 +8,6 @@
 
 在接触 Kubernetes 的第一个月，Marko 撰写了一篇分为上下两部分的博客文章，讲述了团队在 OpenShift 和 Kubernetes 上运行 JBoss WildFly 集群时遇到的若干问题。这篇文章引起了 Manning Publications 的关注，进而促成了写书邀请。历经多年努力，《Kubernetes in Action》于 2017 年出版，广受好评，对此 Marko 始终心存感激。
 
-随着 Kubernetes 生态系统的快速演进，第二版势在必行。这一次，Marko 与 Kevin 结为合著者，基于他们共同的实践经验。本书的篇幅随 Kubernetes 自身一同增长，因此《Kubernetes in Action, Second Edition》聚焦于**为 Kubernetes 开发应用和在 Kubernetes 上开发应用**的基础知识。
+随着 Kubernetes 生态系统的快速演进，第二版势在必行。这一次，Marko 与 Kevin 再次组队，写下了他们共同的实践经验。本书的篇幅随 Kubernetes 自身一同增长，因此《Kubernetes in Action, Second Edition》聚焦于**为 Kubernetes 开发应用和在 Kubernetes 上开发应用**的基础知识。
 
 希望这本书能帮助您高效驾驭 Kubernetes，并享受这个过程。
